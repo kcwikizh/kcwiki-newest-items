@@ -1,5 +1,11 @@
 [
   {
+    "title": "刺鲅",
+    "remark": "修饰语句 修正笔误",
+    "date": "2026/12/8",
+    "contributor": "Zhangkanbbc"
+  },
+  {
     "title": "大和",
     "remark": "【回退演练】恢复演练前内容",
     "date": "2026/12/3",
@@ -21,12 +27,6 @@
     "title": "由良",
     "remark": "由良 改侦：去掉重复的舰种行",
     "date": "2026/12/2",
-    "contributor": "黑化丶路人"
-  },
-  {
-    "title": "沙盒:12.7cm连装炮C型改三H/对空CI测试",
-    "remark": "沙盒测试：对空CI表",
-    "date": "2026/11/24",
     "contributor": "黑化丶路人"
   }
 ]
