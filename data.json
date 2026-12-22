@@ -1,5 +1,11 @@
 [
   {
+    "title": "扶桑",
+    "remark": "内容扩充",
+    "date": "2026/12/21",
+    "contributor": "Krayton sendai"
+  },
+  {
     "title": "刺鲅",
     "remark": "修饰语句 修正笔误",
     "date": "2026/12/8",
@@ -20,12 +26,6 @@
   {
     "title": "高波",
     "remark": "高波 改侦：去掉重复的舰种行",
-    "date": "2026/12/2",
-    "contributor": "黑化丶路人"
-  },
-  {
-    "title": "由良",
-    "remark": "由良 改侦：去掉重复的舰种行",
     "date": "2026/12/2",
     "contributor": "黑化丶路人"
   }
