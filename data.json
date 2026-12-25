@@ -1,5 +1,11 @@
 [
   {
+    "title": "JiJi",
+    "remark": "调整格式、排版",
+    "date": "2026/12/24",
+    "contributor": "Shineflame"
+  },
+  {
     "title": "扶桑",
     "remark": "内容扩充",
     "date": "2026/12/21",
@@ -20,12 +26,6 @@
   {
     "title": "川内",
     "remark": "川内 改侦：去掉重复的舰种行",
-    "date": "2026/12/2",
-    "contributor": "黑化丶路人"
-  },
-  {
-    "title": "高波",
-    "remark": "高波 改侦：去掉重复的舰种行",
     "date": "2026/12/2",
     "contributor": "黑化丶路人"
   }
