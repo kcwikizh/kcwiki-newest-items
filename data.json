@@ -1,5 +1,11 @@
 [
   {
+    "title": "任务/最新任务",
+    "remark": "添加前置任务",
+    "date": "2026/12/29",
+    "contributor": "黑化丶路人"
+  },
+  {
     "title": "61cm四连装(酸素)鱼雷五型改三",
     "remark": "内容扩充",
     "date": "2026/12/27",
@@ -22,11 +28,5 @@
     "remark": "修饰语句 修正笔误",
     "date": "2026/12/8",
     "contributor": "Zhangkanbbc"
-  },
-  {
-    "title": "大和",
-    "remark": "【回退演练】恢复演练前内容",
-    "date": "2026/12/3",
-    "contributor": "黑化丶路人"
   }
 ]
